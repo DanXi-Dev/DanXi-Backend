@@ -41,11 +41,6 @@ action = "https://danxi-dev.feishu.cn/wiki/NfSfwq5I2izsbbkTcNdcnbgXnrf"
 button = "立即加入"
 
 [[banners]]
-title = "冬令营招募|四川兴文"
-action = "https://mp.weixin.qq.com/s/Wl2hK2PnH0ieM-seqfuWnw"	
-button = "点点兴光"
-
-[[banners]]
 title = "计小猿暖心故事征集"
 action = "#776145"	
 button = "聊一聊"
