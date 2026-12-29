@@ -51,7 +51,7 @@ action = "https://mp.weixin.qq.com/s/oczP3B-NJKGvfToeHFH3wQ"
 button = "实践邀约"
 
 [[banners]]
-title = "全校课程资料总平台共建"
+title = "全校课程资料总平台初建"
 action = "#798097"
 button = "了解详情"
 
