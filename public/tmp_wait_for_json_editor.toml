@@ -50,6 +50,11 @@ title = "重走浙东唐诗之路"
 action = "https://mp.weixin.qq.com/s/oczP3B-NJKGvfToeHFH3wQ"	
 button = "实践邀约"
 
+[[banners]]
+title = "全校课程资料总平台共建"
+action = "#798097"
+button = "了解详情"
+
 [semester_start_date]
 527 = "2026-09-07" # 26-27上
 504 = "2025-09-08" # 25-26上
