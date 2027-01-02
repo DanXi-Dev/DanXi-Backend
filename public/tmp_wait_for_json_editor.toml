@@ -85,7 +85,7 @@ words = [ "嘉然今天吃掉了你的脑子", "蒙古上单大战帝国海军",
 
 [latest_version]
 # swift = "2.0.6" # swift 版不再需要这一字段
-flutter = "1.5.3"
+flutter = "1.6.0"
 
 [[sticker]]
 id = "dx_murderous"
